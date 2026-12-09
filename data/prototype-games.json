@@ -1,0 +1,259 @@
+{
+  "color-match": {
+    "tasks": [
+      {
+        "id": "color-match-red",
+        "instruction": "สตรอว์เบอร์รีมีสีอะไร",
+        "audioUrl": null,
+        "sources": [
+          {
+            "id": "strawberry-red",
+            "colorId": "red",
+            "label": "สตรอว์เบอร์รีสีแดง",
+            "imagePath": "assets/images/prototypes/strawberry-red.webp"
+          }
+        ],
+        "targets": [
+          {"id": "red", "colorId": "red", "label": "สีแดง"},
+          {"id": "yellow", "colorId": "yellow", "label": "สีเหลือง"},
+          {"id": "blue", "colorId": "blue", "label": "สีน้ำเงิน"},
+          {"id": "orange", "colorId": "orange", "label": "สีส้ม"},
+          {"id": "green", "colorId": "green", "label": "สีเขียว"}
+        ],
+        "expected": {"sourceColorId": "red", "targetId": "red"}
+      },
+      {
+        "id": "color-match-yellow",
+        "instruction": "รถมีสีอะไร",
+        "audioUrl": null,
+        "sources": [
+          {
+            "id": "car-yellow",
+            "colorId": "yellow",
+            "label": "รถสีเหลือง",
+            "imagePath": "assets/images/prototypes/car-yellow.webp"
+          }
+        ],
+        "targets": [
+          {"id": "red", "colorId": "red", "label": "สีแดง"},
+          {"id": "yellow", "colorId": "yellow", "label": "สีเหลือง"},
+          {"id": "blue", "colorId": "blue", "label": "สีน้ำเงิน"},
+          {"id": "orange", "colorId": "orange", "label": "สีส้ม"},
+          {"id": "green", "colorId": "green", "label": "สีเขียว"}
+        ],
+        "expected": {"sourceColorId": "yellow", "targetId": "yellow"}
+      },
+      {
+        "id": "color-match-blue",
+        "instruction": "เสื้อมีสีอะไร",
+        "audioUrl": null,
+        "sources": [
+          {
+            "id": "shirt-blue",
+            "colorId": "blue",
+            "label": "เสื้อสีน้ำเงิน",
+            "imagePath": "assets/images/prototypes/shirt-blue.webp"
+          }
+        ],
+        "targets": [
+          {"id": "red", "colorId": "red", "label": "สีแดง"},
+          {"id": "yellow", "colorId": "yellow", "label": "สีเหลือง"},
+          {"id": "blue", "colorId": "blue", "label": "สีน้ำเงิน"},
+          {"id": "orange", "colorId": "orange", "label": "สีส้ม"},
+          {"id": "green", "colorId": "green", "label": "สีเขียว"}
+        ],
+        "expected": {"sourceColorId": "blue", "targetId": "blue"}
+      },
+      {
+        "id": "color-match-orange",
+        "instruction": "ส้มมีสีอะไร",
+        "audioUrl": null,
+        "sources": [
+          {
+            "id": "orange-fruit",
+            "colorId": "orange",
+            "label": "ส้มสีส้ม",
+            "imagePath": "assets/images/prototypes/orange-fruit.webp"
+          }
+        ],
+        "targets": [
+          {"id": "red", "colorId": "red", "label": "สีแดง"},
+          {"id": "yellow", "colorId": "yellow", "label": "สีเหลือง"},
+          {"id": "blue", "colorId": "blue", "label": "สีน้ำเงิน"},
+          {"id": "orange", "colorId": "orange", "label": "สีส้ม"},
+          {"id": "green", "colorId": "green", "label": "สีเขียว"}
+        ],
+        "expected": {"sourceColorId": "orange", "targetId": "orange"}
+      },
+      {
+        "id": "color-match-green",
+        "instruction": "กบมีสีอะไร",
+        "audioUrl": null,
+        "sources": [
+          {
+            "id": "frog-green",
+            "colorId": "green",
+            "label": "กบสีเขียว",
+            "imagePath": "assets/images/prototypes/frog-green.webp"
+          }
+        ],
+        "targets": [
+          {"id": "red", "colorId": "red", "label": "สีแดง"},
+          {"id": "yellow", "colorId": "yellow", "label": "สีเหลือง"},
+          {"id": "blue", "colorId": "blue", "label": "สีน้ำเงิน"},
+          {"id": "orange", "colorId": "orange", "label": "สีส้ม"},
+          {"id": "green", "colorId": "green", "label": "สีเขียว"}
+        ],
+        "expected": {"sourceColorId": "green", "targetId": "green"}
+      }
+    ]
+  },
+  "rabbit-tail": {
+    "imagePath": "assets/images/prototypes/rabbit-back.webp",
+    "pairs": [
+      {"id": "red", "colorId": "red", "label": "สีแดง"},
+      {"id": "yellow", "colorId": "yellow", "label": "สีเหลือง"},
+      {"id": "blue", "colorId": "blue", "label": "สีน้ำเงิน"},
+      {"id": "orange", "colorId": "orange", "label": "สีส้ม"},
+      {"id": "green", "colorId": "green", "label": "สีเขียว"}
+    ]
+  },
+  "rabbit-path": {
+    "rabbitImagePath": "assets/images/prototypes/rabbit-side.webp",
+    "foodImagePath": "assets/images/prototypes/carrots.webp",
+    "steps": [
+      {"id": "1", "colorId": "red", "label": "สีแดง"},
+      {"id": "2", "colorId": "blue", "label": "สีน้ำเงิน"},
+      {"id": "3", "colorId": "green", "label": "สีเขียว"},
+      {"id": "4", "colorId": "yellow", "label": "สีเหลือง"},
+      {"id": "5", "colorId": "red", "label": "สีแดง"},
+      {"id": "6", "colorId": "green", "label": "สีเขียว"},
+      {"id": "7", "colorId": "orange", "label": "สีส้ม"},
+      {"id": "8", "colorId": "yellow", "label": "สีเหลือง"},
+      {"id": "9", "colorId": "green", "label": "สีเขียว"},
+      {"id": "10", "colorId": "blue", "label": "สีน้ำเงิน"},
+      {"id": "11", "colorId": "red", "label": "สีแดง"},
+      {"id": "12", "colorId": "orange", "label": "สีส้ม"},
+      {"id": "13", "colorId": "yellow", "label": "สีเหลือง"},
+      {"id": "14", "colorId": "blue", "label": "สีน้ำเงิน"}
+    ]
+  },
+  "color-sort": {
+    "tasks": [
+      {
+        "id": "color-sort-red",
+        "instruction": "สตรอว์เบอร์รีมีสีอะไรนะ",
+        "audioUrl": null,
+        "sources": [
+          {
+            "id": "strawberry-red",
+            "colorId": "red",
+            "label": "สตรอว์เบอร์รีสีแดง",
+            "imagePath": "assets/images/prototypes/strawberry-red.webp"
+          }
+        ],
+        "targets": [
+          {"id": "red", "colorId": "red", "label": "กล่องสีแดง"},
+          {"id": "yellow", "colorId": "yellow", "label": "กล่องสีเหลือง"},
+          {"id": "blue", "colorId": "blue", "label": "กล่องสีน้ำเงิน"},
+          {"id": "orange", "colorId": "orange", "label": "กล่องสีส้ม"},
+          {"id": "green", "colorId": "green", "label": "กล่องสีเขียว"}
+        ],
+        "expected": {"sourceColorId": "red", "targetId": "red"}
+      },
+      {
+        "id": "color-sort-yellow",
+        "instruction": "กล้วยมีสีอะไรนะ",
+        "audioUrl": null,
+        "sources": [
+          {
+            "id": "banana-yellow",
+            "colorId": "yellow",
+            "label": "กล้วยสีเหลือง",
+            "imagePath": "assets/images/prototypes/banana-yellow.webp"
+          }
+        ],
+        "targets": [
+          {"id": "red", "colorId": "red", "label": "กล่องสีแดง"},
+          {"id": "yellow", "colorId": "yellow", "label": "กล่องสีเหลือง"},
+          {"id": "blue", "colorId": "blue", "label": "กล่องสีน้ำเงิน"},
+          {"id": "orange", "colorId": "orange", "label": "กล่องสีส้ม"},
+          {"id": "green", "colorId": "green", "label": "กล่องสีเขียว"}
+        ],
+        "expected": {"sourceColorId": "yellow", "targetId": "yellow"}
+      },
+      {
+        "id": "color-sort-blue",
+        "instruction": "ถุงเท้ามีสีอะไรนะ",
+        "audioUrl": null,
+        "sources": [
+          {
+            "id": "socks-blue",
+            "colorId": "blue",
+            "label": "ถุงเท้าสีน้ำเงิน",
+            "imagePath": "assets/images/prototypes/socks-blue.webp"
+          }
+        ],
+        "targets": [
+          {"id": "red", "colorId": "red", "label": "กล่องสีแดง"},
+          {"id": "yellow", "colorId": "yellow", "label": "กล่องสีเหลือง"},
+          {"id": "blue", "colorId": "blue", "label": "กล่องสีน้ำเงิน"},
+          {"id": "orange", "colorId": "orange", "label": "กล่องสีส้ม"},
+          {"id": "green", "colorId": "green", "label": "กล่องสีเขียว"}
+        ],
+        "expected": {"sourceColorId": "blue", "targetId": "blue"}
+      },
+      {
+        "id": "color-sort-orange",
+        "instruction": "ส้มมีสีอะไรนะ",
+        "audioUrl": null,
+        "sources": [
+          {
+            "id": "orange-fruit",
+            "colorId": "orange",
+            "label": "ส้มสีส้ม",
+            "imagePath": "assets/images/prototypes/orange-fruit.webp"
+          }
+        ],
+        "targets": [
+          {"id": "red", "colorId": "red", "label": "กล่องสีแดง"},
+          {"id": "yellow", "colorId": "yellow", "label": "กล่องสีเหลือง"},
+          {"id": "blue", "colorId": "blue", "label": "กล่องสีน้ำเงิน"},
+          {"id": "orange", "colorId": "orange", "label": "กล่องสีส้ม"},
+          {"id": "green", "colorId": "green", "label": "กล่องสีเขียว"}
+        ],
+        "expected": {"sourceColorId": "orange", "targetId": "orange"}
+      },
+      {
+        "id": "color-sort-green",
+        "instruction": "มะม่วงมีสีอะไรนะ",
+        "audioUrl": null,
+        "sources": [
+          {
+            "id": "mango-green",
+            "colorId": "green",
+            "label": "มะม่วงสีเขียว",
+            "imagePath": "assets/images/prototypes/mango-green.webp"
+          }
+        ],
+        "targets": [
+          {"id": "red", "colorId": "red", "label": "กล่องสีแดง"},
+          {"id": "yellow", "colorId": "yellow", "label": "กล่องสีเหลือง"},
+          {"id": "blue", "colorId": "blue", "label": "กล่องสีน้ำเงิน"},
+          {"id": "orange", "colorId": "orange", "label": "กล่องสีส้ม"},
+          {"id": "green", "colorId": "green", "label": "กล่องสีเขียว"}
+        ],
+        "expected": {"sourceColorId": "green", "targetId": "green"}
+      }
+    ]
+  },
+  "ice-cream": {
+    "orders": [
+      {"id": "1", "colors": ["orange", "green", "blue", "red", "yellow"]},
+      {"id": "2", "colors": ["red", "blue", "orange", "yellow", "green"]},
+      {"id": "3", "colors": ["yellow", "orange", "green", "blue", "red"]},
+      {"id": "4", "colors": ["green", "red", "yellow", "orange", "blue"]},
+      {"id": "5", "colors": ["blue", "yellow", "red", "green", "orange"]}
+    ]
+  }
+}

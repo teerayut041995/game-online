@@ -1,0 +1,7 @@
+[
+  {"id":"color-match","title":"ฉันมีสีอะไร","instruction":"จับคู่ภาพกับสีเดียวกัน","route":"games/color-match.php"},
+  {"id":"rabbit-tail","title":"หางฉันอยู่ไหน","instruction":"นำหางไปติดกระต่ายสีเดียวกัน","route":"games/rabbit-tail.php"},
+  {"id":"rabbit-path","title":"พาฉันไปหาอาหารหน่อยได้ไหม","instruction":"เลือกสีให้ตรงกับทางเดิน","route":"games/rabbit-path.php"},
+  {"id":"color-sort","title":"แยกสีให้ฉันหน่อย","instruction":"นำของใส่กล่องสีเดียวกัน","route":"games/color-sort.php"},
+  {"id":"ice-cream","title":"มาทำไอศกรีมกันเถอะ","instruction":"วางไอศกรีมตามแบบจากล่างขึ้นบน","route":"games/ice-cream.php"}
+]
